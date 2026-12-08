@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://github.com/modul-i-ch-190/proxmox-fleet-provisioning/actions/workflows/ci.yml"><img src="https://github.com/modul-i-ch-190/proxmox-fleet-provisioning/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/go-1.27-blue.svg" alt="Go 1.27">
-  <img src="https://img.shields.io/badge/Proxmox%20VE-9.x-orange.svg" alt="Proxmox VE 9.x">
+  <img src="https://img.shields.io/badge/go-1.27-00ADD8?logo=go&logoColor=white" alt="Go 1.27">
+  <img src="https://img.shields.io/badge/Proxmox%20VE-9.x-E57000?logo=proxmox&logoColor=white" alt="Proxmox VE 9.x">
 </p>
 
 # proxmox-fleet-provisioning
