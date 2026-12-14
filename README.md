@@ -4,9 +4,18 @@
 
 <p align="center">
   <a href="https://github.com/modul-i-ch-190/proxmox-fleet-provisioning/actions/workflows/ci.yml"><img src="https://github.com/modul-i-ch-190/proxmox-fleet-provisioning/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/go-1.27-00ADD8?logo=go&logoColor=white" alt="Go 1.27">
-  <img src="https://img.shields.io/badge/Proxmox%20VE-9.x-E57000?logo=proxmox&logoColor=white" alt="Proxmox VE 9.x">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.27.4-00ADD8?logo=go&logoColor=white" alt="Go 1.27.4"></a>
+  <a href="https://www.proxmox.com/en/products/proxmox-virtual-environment/overview"><img src="https://img.shields.io/badge/proxmox%20VE-9.x-E57000?logo=proxmox&logoColor=white" alt="Proxmox VE 9.x"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.hpe.com/us/en/compute/proliant-servers.html"><img src="https://img.shields.io/badge/HPE%20ProLiant-DL160%20Gen10-01A982?logo=hp&logoColor=white" alt="HPE ProLiant DL160 Gen10"></a>
+  <a href="https://www.dmtf.org/standards/redfish"><img src="https://img.shields.io/badge/iLO-Redfish-01A982" alt="iLO Redfish API"></a>
+  <a href="https://azure.microsoft.com/en-us/products/storage/blobs"><img src="https://img.shields.io/badge/azure-Blob%20Storage-0078D4" alt="Azure Blob Storage"></a>
+  <a href="https://www.debian.org/"><img src="https://img.shields.io/badge/debian-13%20slim-A81D33?logo=debian&logoColor=white" alt="Debian 13 slim"></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/github%20actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+  <a href="https://docs.gitlab.com/ci/"><img src="https://img.shields.io/badge/gitlab%20ci-fallback-FC6D26?logo=gitlab&logoColor=white" alt="GitLab CI"></a>
 </p>
 
 # proxmox-fleet-provisioning
